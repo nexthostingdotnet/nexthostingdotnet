@@ -12,6 +12,7 @@ Game server, VPS and web hosting from Dresden, Germany. Servers in German data c
 - **Web hosting, e-mail and domains**
 
 ### Open source
+- [**nexthosting-connect**](https://github.com/nexthostingdotnet/nexthosting-connect): manage your Nexthosting servers from Claude, ChatGPT, Cursor, VS Code or Gemini CLI. Hosted MCP server, free for every customer.
 - [**gameserver-log-analyzer**](https://github.com/nexthostingdotnet/gameserver-log-analyzer): paste a crash log, get the cause in plain words. PHP library and CLI for Garry's Mod, Minecraft, FiveM and Rust logs, with built-in masking of IPs, Steam IDs and passwords.
 
 ### Free tools for server admins
